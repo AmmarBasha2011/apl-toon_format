@@ -1,0 +1,20 @@
+{
+  "name": "toon_format",
+  "package": "toon-format",
+  "version": "1.0.0",
+  "title": "مكتبة toon_format — مكتبة toon_format للغة APL للغة APL",
+  "description": "مكتبة toon_format للغة APL. كلمات عربية للغة APL تلف حزمة toon_format.",
+  "entry": "toon_format_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "toon-format"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "toon_format"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-toon_format"
+}
